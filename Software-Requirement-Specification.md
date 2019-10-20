@@ -14,12 +14,12 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
-    - [Purpose](#purpose)
-    - [Document Conventions](#document_conventions)
-    - Project Scope
-    - References
-2. Overall Description
+1. [Introduction](#1-introduction)
+    - [Purpose](#11-purpose)
+    - [Document Conventions](#12-document-conventions)
+    - [Project Scope](#13-project-scope)
+    - [References](#14-references)
+2. [Overall Description](#2-overall-description)
     - Product Perspective
     - Product Features
     - User Classes and Characteristics
