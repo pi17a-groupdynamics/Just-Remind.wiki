@@ -20,13 +20,23 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
     - [Project Scope](#13-project-scope)
     - [References](#14-references)
 2. [Overall Description](#2-overall-description)
-    - Product Perspective
-    - Product Features
-    - User Classes and Characteristics
-    - Operating Environment
-    - Design and Implementation Constraints
-    - User Documentation
-    - Dependencies
+    - [Product Perspective](#21-product-perspective)
+    - [Product Features](#22-product-features)
+    - [User Classes and Characteristics](#23user-classes-and-characteristics)
+    - [Operating Environment](#24operating-environment)
+    - [Design and Implementation Constraints](#25design-and-implementation-constraints)
+    - [User Documentation](#26user-documentation)
+    - [Dependencies](#27dependencies)
+3. [System Fearutes](#3-system-fearutes)
+   - [System Fearutes "Structure"](#31-system-fearutes-structure)
+   - [System Fearutes "Systematization"](#32system-feature-systematization)
+   - [System Fearutes "User Interface"](#33system-feature-user-interface)
+   - [System Fearutes "Settings"](#34system-feature-settings)
+   - [System Fearutes "Notifications"](#35system-feature-notifications)
+   - [System Fearutes "Export and Import"](#36system-feature-export-and-import)
+   - [System Fearutes "User guide"](#37system-feature-user-guide)
+   - [System Fearutes "Note tabs"](#38system-feature-note-tabs)
+   
 
 ## 1. Introduction 
 
@@ -78,3 +88,91 @@ _Должна быть предусмотрена справка для прод
 ### 2.7	Dependencies
 
 _Требуется пакет Microsoft .NET Framework 4.6.1._
+
+## 3. System Fearutes
+
+### 3.1 System Fearutes "Structure"
+
+#### 3.1.1 Description and Priority
+
+_Продукт должен состоять из основного модуля, файла конфигурации, файлов локализации и файлов с напоминаниями._
+
+#### 3.1.2 Functional Requirements
+- REQ-1:	В задачи основного модуля Just Remind входит создание и сохранение напоминаний, а также своевременный вывод этих напоминаний пользователю.
+- REQ-2:	В задачи файла конфигурации входит хранение данных о языке интерфейса, о директории к файлу с напоминаниями и другой информации, необходимой при загрузке приложения.
+- REQ-3:    В задачи файлов локализации входит хранение данных о всём тексте, размещённом на элементах управления окном приложения.
+- REQ-4:    В задачи файлов с напоминаниями входит хранение данных о напоминаниях, ранее введённых пользователями. В этих файлах хранится вся информация о напоминаниях: текст напоминания; необходимость повторения; интервал повторения; дата и время, когда пользователь должен увидеть уведомление и т.д.
+
+### 3.2	System Feature “Systematization”
+
+#### 3.2.1 Description and Priority
+
+_Продукт должен систематизировать данные. Приоритет высокий._
+
+#### 3.2.2 Functional Requirements
+- REQ-1:	Продукт должен систематизировать напоминания по категориям (личные, дни рождения, праздники).
+- REQ-2:    Продукт должен упорядочивать напоминания по дате.
+- REQ-3:    Продукт должен отдельно выделять особо важные напоминания.
+
+### 3.3	System Feature “User Interface” 
+
+#### 3.3.1 Description and Priority
+
+_Продукт должен иметь интуитивно понятный и удобный пользовательский интерфейс. Приоритет средний._
+
+#### 3.3.2 Functional Requirements
+- REQ-1:	Интерфейс не должен быть навязчивым и слишком ярким.
+- REQ-2:	Интерфейс должен быть выполнен в спокойной цветовой гамме.
+- REQ-3:	Интерфейс должен быть выполнен в стиле минимализма.
+- REQ-4:    Интерфейс должен предусматривать всплывающие подсказки при первом запуске приложения.
+
+### 3.4	System Feature “Settings” 
+
+#### 3.4.1 Description and Priority
+
+_Продукт должен иметь блок настроек, который сохраняется между запусками программы. Приоритет высокий._
+
+#### 3.4.2 Functional Requirements
+- REQ-1:	Продукт должен предоставлять пользователю возможность добавления программы в автозагрузку системы и удаления её из автозагрузки.
+- REQ-2:	Продукт должен предоставлять пользователю возможность изменить язык интерфейса. 
+- REQ-3:    Продукт должен сохранять все настройки в файле конфигурации.
+
+### 3.5	System Feature «Notifications»
+
+#### 3.5.1 Description and Priority
+
+_Продукт должен иметь уведомления для комфортного напоминания пользователю о своих заметках, уведомления будут подразделяться на **важные** и **обычные**. Приоритет высокий._
+
+#### 3.5.2 Functional Requirements
+- REQ-1:     Продукт должен предоставить уведомления нескольких категорий.
+- REQ-2:     Продукт должен предоставить возможность отключения уведомлений на определённый промежуток времени.
+
+### 3.6	System Feature «Export and Import»
+
+#### 3.6.1 Description and Priority
+
+_Продукт должен предоставить возможность экспорта из файла, а также импорт в файл. Приоритет высокий._
+
+#### 3.6.2	Functional Requirements
+- REQ-1:     Продукт должен предоставить возможность экспорта из файла.
+- REQ-2:     Продукт должен предоставить возможность импорта в файл.
+
+### 3.7	System Feature «User guide»
+
+#### 3.7.1	Description and Priority
+
+_Продукт должен предоставить руководство пользователя, а также слой подсказок на экран при первом запуске. Приоритет средний._ 
+
+#### 3.7.2 Functional Requirements
+- REQ-1:     Продукт предоставит руководство пользователя для понимания   функционирования приложения.
+- REQ-2:     Продукт дополнительно предоставит слой подсказок на экран при первом запуске.
+
+### 3.8	System Feature «Note tabs»
+
+#### 3.8.1	Description and Priority
+
+_Продукт для более комфортной сортировки  предоставит несколько вкладок для заметок: личные, праздники и дни рождения. Приоритет высокий._
+
+#### 3.8.2	Functional Requirements
+- REQ-1:    Продукт предоставит вариативность вкладок внутри приложения.
+- REQ-2:    Продукт также предоставит возможность помечать заметки как ВАЖНЫЕ для более комфортной сортировки.
