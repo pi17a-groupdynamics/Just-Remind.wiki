@@ -43,7 +43,8 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
 5. [Other Nonfunctional Requirements](#5-other-nonfunctional-requirements)
    - [Performance Requirements](#51-preformance-requirements)
    - [Security Requirements](#52-security-requirements)
-   - [...Requirements (and so on)](#53-...requirements-(and so on))
+   - [Requirements and so on](#53-requirements-and-so-on)
+
 Appendix A. Glossary
    
 
