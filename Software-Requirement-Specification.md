@@ -43,7 +43,7 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
 5. [Other Nonfunctional Requirements](#5-other-nonfunctional-requirements)
    - [Performance Requirements](#51-performance-requirements)
    - [Security Requirements](#52-security-requirements)
-   - [Requirements (and so on)](#53-requirements-(-and-so-on-))
+   - [Requirements ( and so on )](#53-requirements-(-and-so-on-))
 
    [Appendix A Glossary](appendix-a-glossary)
 
@@ -220,7 +220,7 @@ Not applicable.
 ### 5.2 Security Requirements
 Авторизация внутри приложения отсутствует, идентификация пользователя происходит при запуске ОС. Методы шифрования отсутствуют.
 
-### 5.3 Requirements (and so on)
+### 5.3 Requirements ( and so on )
 
 ## Appendix A Glossary
 
