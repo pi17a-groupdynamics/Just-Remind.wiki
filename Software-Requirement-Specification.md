@@ -189,7 +189,8 @@ _Продукт для более комфортной сортировки  п�
 ## 4. External Interface Requirements
 
 ### 4.1 User Interfaces
-Документы:
+См. документы:
+
 Just Remind_Screens_BirthReminderWindow.pdf
 
 Just Remind_Screens_DropDownListTrayMenu.pdf
