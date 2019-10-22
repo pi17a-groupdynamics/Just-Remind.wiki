@@ -181,8 +181,13 @@ _Продукт для более комфортной сортировки  п�
 
 ### 4.1 User Interfaces
 Документы:
- Just Remind_Screens_BirthReminderWindow.pdf
- Just Remind_Screens_DropDownListTrayMenu.pdf
+Just Remind_Screens_BirthReminderWindow.pdf
+Just Remind_Screens_DropDownListTrayMenu.pdf
+Just Remind_Screens_FileTrayMenu.pdf
+Just Remind_Screens_HolidaysReminderWindow.pdf
+Just Remind_Screens_MainWindow.pdf
+Just Remind_Screens_SettingsTrayMenu.pdf 
+Just Remind_Screens_SettingsWindow.pdf
 
 ### 4.2 Hardware Interfaces
 Not applicable.
