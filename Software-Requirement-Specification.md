@@ -44,6 +44,7 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
    - [Performance Requirements](#51-performance-requirements)
    - [Security Requirements](#52-security-requirements)
    - [Requirements and so on](#53-requirements-and-so-on)
+
 Appendix A Glossary(appendix-a-glossary)
 
 ## 1. Introduction 
@@ -190,12 +191,19 @@ _Продукт для более комфортной сортировки  п�
 ### 4.1 User Interfaces
 Документы:
 Just Remind_Screens_BirthReminderWindow.pdf
+
 Just Remind_Screens_DropDownListTrayMenu.pdf
+
 Just Remind_Screens_FileTrayMenu.pdf
+
 Just Remind_Screens_HolidaysReminderWindow.pdf
+
 Just Remind_Screens_MainWindow.pdf
+
 Just Remind_Screens_SettingsTrayMenu.pdf 
+
 Just Remind_Screens_SettingsWindow.pdf
+
 
 ### 4.2 Hardware Interfaces
 Not applicable.
