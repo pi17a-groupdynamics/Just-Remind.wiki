@@ -204,7 +204,6 @@ Just Remind_Screens_SettingsTrayMenu.pdf
 
 Just Remind_Screens_SettingsWindow.pdf
 
-
 ### 4.2 Hardware Interfaces
 Not applicable.
 
