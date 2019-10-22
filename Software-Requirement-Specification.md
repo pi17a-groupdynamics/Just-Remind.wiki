@@ -45,7 +45,7 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
    - [Security Requirements](#52-security-requirements)
    - [Requirements and so on](#53-requirements-and-so-on)
 
-Appendix A Glossary(appendix-a-glosarry)
+Appendix A: Glossary(appendix-a:-glosarry)
    
 
 ## 1. Introduction 
