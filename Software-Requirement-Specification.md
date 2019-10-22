@@ -45,8 +45,7 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
    - [Security Requirements](#52-security-requirements)
    - [Requirements and so on](#53-requirements-and-so-on)
 
-Appendix A: Glossary(appendix-a:-glosarry)
-   
+Appendix A Glossary(appendix-a-glossary)
 
 ## 1. Introduction 
 
@@ -215,7 +214,7 @@ Not applicable.
 
 ### 5.3 Requirements and so on
 
-## Appendix A: Glossary
+## Appendix A Glossary
 
 ### Уведомления
 Способ распространения информации, при помощи которого данные поступают к пользователю на основе установленных им параметров, пользователь их принимает либо отвергает.
