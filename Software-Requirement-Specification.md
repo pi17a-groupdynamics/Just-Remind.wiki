@@ -213,7 +213,7 @@ Not applicable.
 ### 5.2 Security Requirements
 Авторизация внутри приложения отсутствует, идентификация пользователя происходит при запуске ОС. Методы шифрования отсутствуют.
 
-### 5.3 ... Requirements(and so on)
+### 5.3 Requirements and so on
 
 ## Appendix A: Glossary
 
