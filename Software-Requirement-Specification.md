@@ -46,6 +46,7 @@ Oleg Semerikov 14/03/2019 Add glossary 1.0
    - [Requirements and so on](#53-requirements-and-so-on)
 
    [Appendix A Glossary](appendix-a-glossary)
+   - [Уведомления](#уведомления)
 
 ## 1. Introduction 
 
